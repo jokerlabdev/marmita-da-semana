@@ -398,10 +398,10 @@
 
 <script>
   // SUBSTITUIR pela URL do checkout da Kiwify quando o produto for cadastrado.
-  var https://pay.kiwify.com.br/yHpGE1M = "";
+  var CHECKOUT_URL = "https://pay.kiwify.com.br/yHpGE1M";
   document.querySelectorAll("[data-checkout]").forEach(function (a) {
-    if (https://pay.kiwify.com.br/yHpGE1M) {
-      a.href = https://pay.kiwify.com.br/yHpGE1M;
+    if (CHECKOUT_URL) {
+      a.href = CHECKOUT_URL;
     } else {
       a.addEventListener("click", function (e) {
         e.preventDefault();
